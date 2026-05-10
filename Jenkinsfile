@@ -3,7 +3,8 @@ pipeline {
  stages {
  stage('Clone') {
  steps {
- git 'https://github.com/AdityaRaj1010/ImmutableStringGuava.git'
+ git branch: 'main',
+ url:'https://github.com/AdityaRaj1010/ImmutableStringGuava.git'
  }
  }
  stage('Build') {
